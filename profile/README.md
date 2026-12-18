@@ -7,6 +7,7 @@ We are currently working on [Nodex](https://nodexpanel.com). Our batteries-inclu
 But we also run and support other cool projects:
 - [mannmade.tf](https://mannmade.tf): a storefront of original and handcrafted Team Fortress 2 merch by shork and Twash.
 - [tfconnect.org](https://tfconnect.org): annual TF2 livestream event, that raised over $110,000 in support of various charities such as SpecialEffect!
+- [sptest](https://github.com/ampersoftware/sptest): sourcemod testing framework, that doesn't require the game to run. 
 
 In the past, some of our members also worked on this:
 - [TF: Source 2](https://x.com/TeamFortressS2) (archived): a community mod bringing TF2 to Source 2 using s&box.
